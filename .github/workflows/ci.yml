@@ -16,3 +16,4 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm run build
       - run: npm run typecheck
+      - run: test -f out/index.html && test -f out/robots.txt && test -f out/sitemap.xml && test -f out/_headers
