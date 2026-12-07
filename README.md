@@ -8,7 +8,7 @@ Use Node.js 22. Run `npm install`, `npm run dev`, `npm run build` and `npm run t
 
 ## Deployment
 
-Import into Vercel and preview before merging. Verify existing root DNS before configuring coreystevens.dev; preserve project subdomains. No environment variables required.
+Create a Cloudflare Pages project connected to GitHub. Production branch: main. Preview branch: feat/portfolio-site. Build command: npm run build. Output directory: out. Set NODE_VERSION=22. Preview before merging. Verify existing root DNS before configuring coreystevens.dev; preserve project subdomains. No environment variables required.
 
 ## Launch checklist
 
