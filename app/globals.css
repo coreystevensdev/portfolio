@@ -53,3 +53,27 @@ body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}body>
 
 /* Final editorial alignment and engineering evidence. */
 .masthead nav a{text-decoration:none}.masthead nav a:hover,.masthead nav a[aria-current="page"]{text-decoration:underline}.hero-workspace,.hero .portrait{background:#dbe1c9;padding:8px;align-self:center}.hero-workspace figcaption,.hero .portrait figcaption{font-size:.75rem;font-weight:500;padding:8px 4px 4px;margin:0;min-height:32px}.hero-workspace img,.hero .portrait img{display:block;width:100%;object-fit:cover}.feature-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;border-top:1px solid var(--line);padding-top:12px}.feature-metrics dt{font:700 2rem/1.1 Georgia,serif}.feature-metrics dd{font-size:.85rem;margin:4px 0}.home-grid .all-work{justify-content:flex-start}.project-index{list-style:none;padding:0;margin:8px 0 12px;width:100%}.project-index li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);font-size:.82rem}.project-index li a{margin:0;min-height:44px;overflow-wrap:anywhere}.project-index li span{font-size:.72rem;color:var(--muted)}.home-grid article>a:first-child{margin:0;width:100%;display:block}.home-grid article>.eyebrow{margin-top:8px}.contact .contact-button{background:var(--paper);color:var(--green);padding:8px 20px;text-decoration:none}.contact .contact-email{font-size:1rem;margin-bottom:0}.footer{background:transparent;border-top:1px solid var(--line)}.action,.project-shot,.contact-button{transition:background-color .15s,box-shadow .15s}@media(prefers-reduced-motion:reduce){.action,.project-shot,.contact-button{transition:none}}@media(min-width:1050px){.hero{grid-template-columns:minmax(0,1.45fr) repeat(2,minmax(0,.825fr))}.hero-workspace img,.hero .portrait img{aspect-ratio:4/5}}
+
+/* Signature editorial edition — asymmetric composition, quiet technical details. */
+.hero{position:relative;padding-block:clamp(44px,6vw,90px);align-items:center}
+.hero h1{font-size:clamp(3.2rem,6vw,6.8rem);line-height:.94;letter-spacing:-.065em;text-wrap:balance}
+.hero .eyebrow{display:flex;align-items:center;gap:10px;letter-spacing:.09em}
+.hero .eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:#52734d;flex:none}
+.hero .role{font-family:Georgia,serif;font-weight:400;font-style:italic;color:var(--green)}
+.hero-workspace,.hero .portrait{background:transparent;padding:0}
+.hero-workspace img{aspect-ratio:4/5;border-radius:48% 48% 3px 3px / 22% 22% 3px 3px}
+.hero .portrait img{border-radius:3px;aspect-ratio:4/5}
+.hero-workspace figcaption,.hero .portrait figcaption{border-bottom:1px solid var(--line);padding:10px 0;font-family:ui-monospace,monospace;font-size:.68rem}
+.credentials{padding-inline:0}
+.credentials strong{font-family:Georgia,serif;font-size:1.2rem}
+.work-heading h2{font-weight:400}
+.home-work .featured{border:0;border-radius:2px 44px 2px 2px;padding:clamp(24px,4vw,56px)}
+.home-work .featured h3{font-size:clamp(2.6rem,5vw,4.8rem);letter-spacing:-.055em}
+.home-work .project-shot{box-shadow:0 12px 28px #21443520;border-radius:4px;overflow:hidden}
+.home-grid article:not(.all-work){border-top:1px solid var(--line)}
+.home-grid .all-work{background:#e8ddca}
+.contact{border-radius:2px 48px 2px 2px;position:relative}
+.contact h2{font-weight:400;font-size:clamp(2.8rem,6vw,5rem)}
+@media(min-width:1050px){.hero{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr) minmax(0,.65fr);gap:clamp(20px,3vw,44px)}.hero .portrait{align-self:end;margin-bottom:0}.hero .portrait img{aspect-ratio:3/4}.hero-workspace{align-self:start}.hero h1{font-size:clamp(3.6rem,5.6vw,6.3rem)}}
+@media(max-width:759px){.hero h1{font-size:clamp(3rem,12vw,5rem)}.hero-workspace img{aspect-ratio:4/5;max-height:480px}.hero .portrait{max-width:260px;justify-self:end}.hero .portrait img{aspect-ratio:1}}
+@media(prefers-reduced-motion:no-preference){.home-work .project-shot,.home-grid article>a:first-child img{transition:transform .22s ease,box-shadow .22s ease}.home-work .project-shot:hover,.home-grid article>a:first-child:hover img{transform:translateY(-4px);box-shadow:0 12px 24px #21443520}}
