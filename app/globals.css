@@ -77,3 +77,15 @@ body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}body>
 @media(min-width:1050px){.hero{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr) minmax(0,.65fr);gap:clamp(20px,3vw,44px)}.hero .portrait{align-self:end;margin-bottom:0}.hero .portrait img{aspect-ratio:3/4}.hero-workspace{align-self:start}.hero h1{font-size:clamp(3.6rem,5.6vw,6.3rem)}}
 @media(max-width:759px){.hero h1{font-size:clamp(3rem,12vw,5rem)}.hero-workspace img{aspect-ratio:4/5;max-height:480px}.hero .portrait{max-width:260px;justify-self:end}.hero .portrait img{aspect-ratio:1}}
 @media(prefers-reduced-motion:no-preference){.home-work .project-shot,.home-grid article>a:first-child img{transition:transform .22s ease,box-shadow .22s ease}.home-work .project-shot:hover,.home-grid article>a:first-child:hover img{transform:translateY(-4px);box-shadow:0 12px 24px #21443520}}
+
+/* Personal identity and project evidence */
+.project-proof{font-size:.85rem;color:var(--green);border-top:1px solid var(--line);padding-top:10px;margin-block:12px;width:100%}
+.project-proof strong{font-family:Georgia,serif;font-size:1.4rem;margin-right:5px}
+.signature-contact{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:center}
+.contact-kicker{font:600 .72rem/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#e4e6d1}
+.contact-mark{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;border-top:1px solid #829b87;padding-top:24px}
+.contact-mark>span{font:italic 700 clamp(6rem,15vw,12rem)/.85 Georgia,serif;letter-spacing:-.12em;color:transparent;-webkit-text-stroke:1px #dbe1c9;padding-right:.12em}
+.contact-mark .mark-dot{color:#e4b180;-webkit-text-stroke:0}
+.contact-mark small{font:500 .68rem/1.5 ui-monospace,monospace;letter-spacing:.15em;color:#dbe1c9;margin-top:18px}
+@media(min-width:760px){.signature-contact{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.contact-mark{border-top:0;border-left:1px solid #829b87;padding:24px 0 24px 20px}}
+@media(min-width:1050px){.hero{grid-template-columns:minmax(0,1.5fr) minmax(0,.92fr) minmax(0,.8fr);gap:clamp(20px,2.5vw,36px)}.hero .portrait img{aspect-ratio:4/5}.hero .portrait{align-self:end}}
