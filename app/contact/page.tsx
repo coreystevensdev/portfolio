@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+export const metadata: Metadata={title:'Contact | Corey Stevens',description:'Contact Corey Stevens and download his résumé.'};
+const github='https://github.com/coreystevensdev';
+export default function Contact(){return <section id="contact" className="section contact"><h1>Get in touch</h1><p>Seeking entry-level software engineering, backend, full-stack and AI application engineering opportunities.</p><div className="actions"><a href="mailto:cstevens3446@gmail.com">Email</a><a href="/resume.pdf" download>Résumé (PDF)</a><a href="https://www.linkedin.com/in/coreystevensdev/">LinkedIn</a><a href={github}>GitHub</a></div></section>;}
