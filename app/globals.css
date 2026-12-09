@@ -137,3 +137,6 @@ body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}body>
 #projects .featured h2{font-size:clamp(2.3rem,4vw,3.4rem)}
 .footer-links{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 @media(min-width:760px){#projects .featured{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}}
+
+/* Consistent decorative punctuation; brighter existing orange on dark green. */
+.accent-dot{color:#a64b19}.contact h1 span,.contact .accent-dot{color:var(--orange)}
