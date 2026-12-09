@@ -119,3 +119,10 @@ body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}body>
 .credentials span{font-size:1rem}
 @media(min-width:760px){.hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,56px)}.hero .portrait{max-width:470px;width:100%}.hero .portrait img{aspect-ratio:1;object-position:center}.hero h1{font-size:clamp(3.6rem,7.4vw,6.8rem)}.masthead nav a{font-size:1.0625rem}}
 @media(max-width:759px){.hero .intro{font-size:1.0625rem}.hero .portrait img{aspect-ratio:4/5}}
+
+/* Mobile-only compact rhythm; preserve desktop featured project composition. */
+.home-work .featured .project-copy{display:contents}
+.home-work .featured{grid-template-columns:minmax(0,1fr)}
+.home-work .featured .project-copy>*{min-width:0}
+@media(min-width:760px){.home-work .featured{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);column-gap:24px;row-gap:0}.home-work .featured .project-copy>*{grid-column:1}.home-work .featured .project-figure{grid-column:2;grid-row:1 / span 7;align-self:center}.home-work .featured .project-copy .actions{grid-column:1}}
+@media(max-width:759px){.hero .portrait img{aspect-ratio:1}.hero{gap:24px;padding-block:28px}.credentials{gap:10px;padding-block:14px}.credentials div+div{padding-top:10px}.home-work{padding-block:26px}.home-work .featured{gap:12px}.home-work .featured .project-figure{margin-block:4px}.home-work .featured .feature-metrics{margin-top:4px}.home-work .featured .actions{margin-top:4px}.home-work .featured .project-copy>p{margin-block:0}.home-grid{gap:12px}.signature-contact{margin-top:12px}}
