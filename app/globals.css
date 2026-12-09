@@ -148,3 +148,12 @@ body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}body>
 #contact.contact p{font-size:1.0625rem}#contact.contact .contact-email{font-size:clamp(1.125rem,2.4vw,1.75rem);font-weight:650;margin-top:1.5rem;margin-bottom:0}#contact.contact .contact-email a{display:inline;overflow-wrap:anywhere;line-height:1.6;padding-block:10px}#contact.contact .contact-email a span{color:var(--orange);white-space:nowrap}
 
 .package-art strong .accent-dot{font:inherit;letter-spacing:inherit;color:#a64b19}
+
+/* Final spacing polish: keep mobile browsing compact and touch targets intact. */
+#projects{border-top:0}
+@media(max-width:759px){
+ #projects .project-copy .actions,#projects .additional .actions{margin-top:8px}
+ #projects .project-copy details{margin-top:12px}
+ .about .tools{row-gap:10px}
+ .about .tools div{padding-block:10px}
+}
