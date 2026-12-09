@@ -140,3 +140,6 @@ body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}body>
 
 /* Consistent decorative punctuation; brighter existing orange on dark green. */
 .accent-dot{color:#a64b19}.contact h1 span,.contact .accent-dot{color:var(--orange)}
+
+/* About: balanced introduction and full-width skills. */
+.about .about-bio{font-size:1.0625rem;min-width:0}.about .about-workspace{margin:0;align-self:center}.about>.about-skills:last-child{grid-column:1/-1;background:transparent;padding:28px 0 0;border-top:1px solid var(--line)}.about .tools{display:grid;gap:16px 24px;margin-bottom:0}.about .tools div{min-width:0;border-bottom:0;padding:12px 0}.about .tools dd{margin:6px 0 0;overflow-wrap:anywhere}.about .tools div:last-child{border-bottom:0}@media(min-width:760px){.about{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}.about .tools{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1050px){.about .tools{grid-template-columns:repeat(4,minmax(0,1fr))}.about .tools div+div{border-left:1px solid var(--line);padding-left:20px}.about .tools div:last-child{border-left:1px solid var(--line)}}
